@@ -27,6 +27,6 @@ Antes de instalar, asegúrate de tener:
    npm run dev
 
 4. **Abrir en el navegador**
-   Normalmente estará disponible en:
+- Normalmente aparece de la siguiente forma:
    ```bash
    http://localhost:5173
