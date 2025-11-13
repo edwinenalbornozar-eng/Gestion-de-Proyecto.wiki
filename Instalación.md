@@ -1,4 +1,4 @@
-# 🧭 Instalación del Proyecto Web - Gestión de Proyecto
+# 🧭 Instalación del Proyecto - Gestión de Proyecto
 
 Este proyecto de Gestión de Proyectos, desarrollado con **React + Vite + TailwindCSS**.
 ## ⚙️ Requisitos previos
@@ -19,10 +19,14 @@ Antes de instalar, asegúrate de tener:
    cd Gestion-de-Proyecto
 
 2. **Instalar dependencias**
+   ```bash
    npm install
 
 3. **Ejecutar en entorno local**
+   ```bash
    npm run dev
 
 4. **Abrir en el navegador**
-   Normalmente estará disponible en: http://localhost:5173
+   Normalmente estará disponible en:
+   ```bash
+   http://localhost:5173
