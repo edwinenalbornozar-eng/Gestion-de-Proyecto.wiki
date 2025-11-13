@@ -36,7 +36,6 @@ Antes de continuar, asegurarse de tener:
 
 ## ⚙️ **Software que se utilizó**
 
-```md
 # ⚙️ Software y Tecnologías Utilizadas
 
 ## 🧠 Frontend
