@@ -34,7 +34,7 @@ Antes de continuar, asegurarse de tener:
 
 ---
 
-## ⚙️ **Software que se utilizó**
+## ⚙️ **Documentación del Proyecto**
 ```md
 # ⚙️ Software y Tecnologías Utilizadas
 
